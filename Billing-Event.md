@@ -40,7 +40,7 @@ use Portaone;
 use Monolog\Logger;
 use Monolog\Handler\StreamHandler;
 
-//extending the with custom construct and handling methods
+//extending the class with custom __construct and handling methods
 class MyEvents extends Portaone\BillingEvent {
 
     public function __construct() {
