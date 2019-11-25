@@ -14,7 +14,7 @@ There two parts:
 In the Composer storage. Just add proper require section:
 
     "require": {
-        "pavlyuts/portabilling": "0.2"
+        "pavlyuts/portabilling": "0.3"
     }
 It is a good idea to fix the version you use. Don't use next wersion without review, I can't promose backward compatibility even will try to keep it. Please, review the [changelog](https://github.com/pavlyuts/portabilling/blob/master/CHANGELOG.md) before to change used version.
 
