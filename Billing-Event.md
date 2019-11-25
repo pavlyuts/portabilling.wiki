@@ -36,12 +36,12 @@ File MyEvent.php:
 <?php
 namespace MyApp;
 
-use Portaone;
+use Portaone\BillingEvent;
 use Monolog\Logger;
 use Monolog\Handler\StreamHandler;
 
 //extending the class with custom __construct and handling methods
-class MyEvents extends Portaone\BillingEvent {
+class MyEvents extends BillingEvent {
 
     public function __construct() {
         //Create logging instance
@@ -67,6 +67,7 @@ namespace MyApp;
 
 require '../../vendor/autoload.php';
 
+//And jest create the instance!
 $a = new MyEvents();
 
 //That's all! )))
