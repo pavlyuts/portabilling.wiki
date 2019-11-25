@@ -33,9 +33,41 @@ Web server root set to ``project/public`` and index to ``index.php``. Composer c
 
 File MyEvent.php:
 ```
+<?php
+namespace MyApp;
 
+use Portaone;
+use Monolog\Logger;
+use Monolog\Handler\StreamHandler;
+
+//extending the with custom construct and handling methods
+class MyEvents extends Portaone\BillingEvent {
+
+    public function __construct() {
+        //Create logging instance
+        $log = new Logger('Events');
+        $log->pushHandler(new StreamHandler('event.log', Logger::DEBUG));
+        
+        //Run the class with credentials and logger
+        parent::__construct(array ('user' => 'testuser', 'password' => 'testkey'), $log);
+    }
+
+    //Event CustomField/Changed will be dispatched here with it's data passsed as stdClass parameter
+    function customFieldChanged($data) {
+        $this->logDebug('CustomField/Changed', array ($data));
+    }
+
+}
 ```
 File index.php
 ```
+<?php
 
+namespace MyApp;
+
+require '../../vendor/autoload.php';
+
+$a = new MyEvents();
+
+//That's all! )))
 ```
