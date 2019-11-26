@@ -64,7 +64,7 @@ class MyEvents extends BillingEvent {
         parent::__construct(array ('user' => 'testuser', 'password' => 'testpassword'), $log);
     }
 
-    //Event CustomField/Changed will be dispatched here with it's data passsed as stdClass parameter
+    //Event CustomField/Changed will be dispatched here with it's data passed as stdClass parameter
     function customFieldChanged($data) {
         $this->logDebug('CAlled handler for CustomField/Changed', array ($data));
         //Business logic must be here, but just log it for now
