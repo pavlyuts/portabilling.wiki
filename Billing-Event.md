@@ -24,7 +24,7 @@ The project structure:
 project
   |--vendor
   |--lib
-  |  |--MyEvent.php
+  |  |--MyEvents.php
   |--public
      |--event
         |--index.php
@@ -43,7 +43,7 @@ Web server root set to ``project/public`` and index to ``index.php``. Composer c
     }
 ```
   
-File MyEvent.php:
+File MyEvents.php:
 ```
 <?php
 namespace MyApp;
