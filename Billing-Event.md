@@ -29,8 +29,20 @@ project
      |--event
         |--index.php
 ```
-Web server root set to ``project/public`` and index to ``index.php``. Composer configured for psr-4 autoload namespace MyApp from directory ``lib``. 
+Web server root set to ``project/public`` and index to ``index.php``. Composer configured for psr-4 autoload namespace MyApp from directory ``lib`` like this:
 
+```
+    "require": {
+        "monolog/monolog": "^2.0",
+	"pavlyuts/portabilling": "*",
+    },
+    "autoload": {
+        "psr-4": {
+            "MyApp\\": "lib/"
+        }
+    }
+```
+  
 File MyEvent.php:
 ```
 <?php
