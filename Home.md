@@ -6,15 +6,16 @@ This package intended to simplify communication to PortaOne billing system while
 
 *Not properly tested, use at your own risk!*
 
-There two parts:
+There classes:
 - **[[Billing API]]** classes wrapping PortaBilling API. Used to create, read, change and remove objects in the billing system.
 - **[[Billing Event]]** class to recieve and handle events from the billing system. 
+- **[[Billing Event Dispatcher]]** class to recieve events from the billing system and dispatch it to multiple HTTP(s) endpoints based on route map. 
 
 ## Installation
 In the Composer storage. Just add proper require section:
 
     "require": {
-        "pavlyuts/portabilling": "0.3"
+        "pavlyuts/portabilling": "0.6"
     }
 It is a good idea to fix the version you use. Don't use next wersion without review, I can't promose backward compatibility even will try to keep it. Please, review the [changelog](https://github.com/pavlyuts/portabilling/blob/master/CHANGELOG.md) before to change used version.
 
