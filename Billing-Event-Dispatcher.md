@@ -56,6 +56,5 @@ $account = [
 $event = new \Portaone\BillingEventDispatcher(
         $map,
         $account,
-        new \Monolog\Logger('Dispatcher', [new \Monolog\Handler\StreamHandler('/var/log/event-dispatcher.log', \Monolog\Logger::DEBUG)]),
-        true
+        new \Monolog\Logger('Dispatcher', [new \Monolog\Handler\StreamHandler('/var/log/event-dispatcher.log', \Monolog\Logger::DEBUG)])
 );
