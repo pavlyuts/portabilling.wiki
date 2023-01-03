@@ -7,7 +7,7 @@ This package intended to simplify communication to PortaOne billing system while
 *Not properly tested, use at your own risk!*
 
 There classes:
-- **[[Billing API]]** classes wrapping PortaBilling API. Used to create, read, change and remove objects in the billing system.
+- **[[Billing API v1]]** classes wrapping PortaBilling API. Used to create, read, change and remove objects in the billing system.
 - **[[Billing Event]]** class to recieve and handle events from the billing system. 
 - **[[Billing Event Dispatcher]]** class to recieve events from the billing system and dispatch it to multiple HTTP(s) endpoints based on route map. 
 
